@@ -20,6 +20,7 @@ import { FAQ } from './app/faq/page';
 import { Contact } from './app/contact/page';
 import { Profile } from './app/profile/page';
 import { Wishlist } from './app/wishlist/page';
+import { Story } from './app/story/page';
 
 import { RoleGuard } from './lib/guards/RoleGuard';
 import { UserRole } from './lib/types/user';
@@ -57,6 +58,7 @@ const AnimatedRoutes = () => {
           <Route path="/faq" element={<FAQ />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/checkout" element={<Checkout />} />
+          <Route path="/story" element={<Story />} />
           
           {/* Protected Routes */}
           <Route element={<AuthGuard />}>

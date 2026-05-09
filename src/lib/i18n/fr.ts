@@ -42,10 +42,31 @@ export const fr = {
     }
   },
   story: {
-    badge: 'La Tradition',
-    title: 'Notre Tradition',
+    badge: 'Notre Héritage',
+    title: 'L\'Héritage Éternel de Dougga',
+    subtitle: 'Voyagez à travers trois millénaires de maîtrise de l\'huile d\'olive au cœur de la Tunisie antique.',
     content: 'Depuis des générations, nous entretenons nos oliveraies avec amour et respect pour la nature. Chaque automne, nous sélectionnons soigneusement les meilleures olives pour créer cet or liquide.',
-    more: 'Lire la suite'
+    more: 'Lire la suite',
+    history: {
+      title: 'Un Héritage Romain',
+      description: 'L\'ancienne cité de Dougga, ou Thugga, perchée majestueusement sur une colline du nord de la Tunisie, est le témoin silencieux de l\'âge d\'or de l\'oléiculture. Sous la domination romaine, cette région est devenue le grenier à huile d\'olive de l\'Empire. Le sol fertile et le climat tempéré ont offert les conditions idéales pour que la variété Chemlali prospère.',
+      image_alt: 'Ruines romaines antiques de Dougga'
+    },
+    heritage: {
+      title: 'Les Gardiens du Domaine',
+      description: 'L\'histoire d\'Olea est tissée par les mains de innombrables familles locales qui cultivent ces collines depuis des siècles. En 1924, une vision collective a émergé pour protéger la pureté de notre récolte face à la vague industrielle. Nous croyons que chaque olivier est un gardien silencieux de notre culture, portant des fruits qui transmettent la sagesse du vent et la force du soleil tunisien à travers les générations.',
+      image_alt: 'Agriculteurs locaux dans les oliveraies'
+    },
+    process: {
+      title: 'Maîtrise Millénaire',
+      description: 'Aujourd\'hui encore, en marchant dans les ruines de Dougga, on peut trouver les meules circulaires en basalte utilisées par les artisans d\'autrefois. Nous combinons ces techniques ancestrales avec la durabilité moderne — pressage à froid des olives quelques heures après la récolte.',
+      image_alt: 'Pressage traditionnel des olives'
+    },
+    terroir: {
+      title: 'Le Sol Sacré',
+      description: 'Le terroir unique de Dougga — un sol riche en calcaire et le soleil de la Méditerranée — crée une huile riche en nutriments avec un profil inimitable. C\'est une saveur façonnée par l\'histoire et protégée par la tradition. Nos oliveraies sont situées à deux pas du Capitole de Dougga.',
+      image_alt: 'Oliveraies au coucher du soleil'
+    }
   },
   common: {
     logo_slogan: 'das gold von dougga',

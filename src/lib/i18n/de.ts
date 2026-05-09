@@ -42,10 +42,31 @@ export const de = {
     }
   },
   story: {
-    badge: 'Die Tradition',
-    title: 'Unsere Tradition',
+    badge: 'Unser Erbe',
+    title: 'Das ewige Erbe von Dougga',
+    subtitle: 'Eine Reise durch drei Jahrtausende Olivenöl-Meisterschaft im Herzen des antiken Tunesiens.',
     content: 'Seit Generationen pflegen wir unsere Olivenhaine mit Liebe und Respekt für die Natur. Jedes Jahr im Herbst wählen wir sorgfältig die besten Oliven aus, um dieses flüssige Gold zu kreieren.',
-    more: 'Mehr lesen'
+    more: 'Mehr lesen',
+    heritage: {
+      title: 'Die Hüter der Haine',
+      description: 'Die Geschichte von Olea wird von den Händen unzähliger lokaler Familien gewebt, die diese Hügel seit Jahrhunderten pflegen. Im Jahr 1924 entstand eine kollektive Vision, um die Reinheit unserer Ernte vor der industriellen Welle zu schützen. Wir glauben, dass jeder Olivenbaum ein stiller Wächter unserer Kultur ist und Früchte trägt, die die Weisheit des Windes und die Kraft der tunesischen Sonne über Generationen hinweg in sich tragen.',
+      image_alt: 'Lokale Bauern in den Olivenhainen'
+    },
+    history: {
+      title: 'Ein römisches Vermächtnis',
+      description: 'Die antike Stadt Dougga, oder Thugga, die majestätisch auf einem Hügel im Norden Tunesiens thront, steht als stiller Zeuge der goldenen Ära des Olivenanbaus. Unter römischer Herrschaft wurde diese Region zur Olivenöl-Kornkammer des Imperiums. Der fruchtbare Boden und das gemäßigte Klima boten die perfekten Bedingungen für das Gedeihen der Sorte Chemlali.',
+      image_alt: 'Antike römische Ruinen von Dougga'
+    },
+    process: {
+      title: 'Jahrtausende alte Meisterschaft',
+      description: 'Noch heute findet man in den Ruinen von Dougga die kreisförmigen Basalt-Mühlsteine, die von antiken Handwerkern verwendet wurden. Wir kombinieren diese überlieferten Techniken mit moderner Nachhaltigkeit – Kaltpressung der Oliven innerhalb weniger Stunden nach der Ernte, um die Polyphenole zu bewahren.',
+      image_alt: 'Traditionelle Olivenpressung'
+    },
+    terroir: {
+      title: 'Der heilige Boden',
+      description: 'Das einzigartige Terroir von Dougga – kalkhaltiger Boden und mediterrane Sonne – erschafft ein nährstoffreiches Öl mit einem Profil, das nicht kopiert werden kann. Es ist ein Geschmack, der von Geschichte geprägt und von Tradition geschützt ist. Unsere Haine liegen nur einen Steinwurf vom Kapitol von Dougga entfernt.',
+      image_alt: 'Olivenhaine bei Sonnenuntergang'
+    }
   },
   common: {
     logo_slogan: 'das gold von dougga',

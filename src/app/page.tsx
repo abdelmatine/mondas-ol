@@ -102,7 +102,7 @@ export const Home = () => {
                 repeat: Infinity,
                 ease: "linear"
               }}
-              src="https://images.unsplash.com/photo-1590483734724-38618542283e?auto=format&fit=crop&q=80&w=800" 
+              src="/harvest.jpg" 
               loading="lazy"
               className="w-full aspect-[4/5] object-cover rounded-sm grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
               alt="Harvest"

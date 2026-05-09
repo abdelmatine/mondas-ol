@@ -17,8 +17,8 @@ export const MOCK_PRODUCTS: Product[] = [
     },
     price: 34.99,
     images: [
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1590483734724-38618542283e?auto=format&fit=crop&q=80&w=800"
+      "/products/product1.jpg",
+      "/products/product4.jpg"
     ],
     category: "premium",
     rating: 4.8,
@@ -42,7 +42,7 @@ export const MOCK_PRODUCTS: Product[] = [
     },
     price: 28.50,
     images: [
-      "https://images.unsplash.com/photo-1541854615901-93c354197834?auto=format&fit=crop&q=80&w=800"
+      "/products/product2.jpg",
     ],
     category: "infusions",
     rating: 4.5,
@@ -66,7 +66,7 @@ export const MOCK_PRODUCTS: Product[] = [
     },
     price: 42.00,
     images: [
-      "https://images.unsplash.com/photo-1505935428862-770b6f24f629?auto=format&fit=crop&q=80&w=800"
+      "/products/product3.jpg"
     ],
     category: "extra-virgin",
     rating: 4.9,
@@ -90,7 +90,7 @@ export const MOCK_PRODUCTS: Product[] = [
     },
     price: 85.00,
     images: [
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=800"
+      "/products/product5.jpg"
     ],
     category: "sets",
     rating: 4.7,

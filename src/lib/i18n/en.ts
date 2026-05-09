@@ -42,10 +42,31 @@ export const en = {
     }
   },
   story: {
-    badge: 'The Tradition',
-    title: 'Our Tradition',
+    badge: 'Our Heritage',
+    title: 'The Eternal Legacy of Dougga',
+    subtitle: 'Journey through three millennia of olive oil mastery in the heart of ancient Tunisia.',
     content: 'For generations, we have tended our olive groves with love and respect for nature. Every autumn, we carefully select the best olives to create this liquid gold.',
-    more: 'Read more'
+    more: 'Read more',
+    history: {
+      title: 'A Roman Legacy',
+      description: 'The ancient city of Dougga, or Thugga, perched majestically on a hill in northern Tunisia, stands as a silent witness to the golden age of olive cultivation. Under Roman rule, this region became the olive oil granary of the Empire. The fertile soil and temperate climate provided the perfect conditions for the Chemlali variety to thrive, producing an oil prized across the Mediterranean.',
+      image_alt: 'Ancient Roman ruins of Dougga'
+    },
+    heritage: {
+      title: 'Guardians of the Grove',
+      description: 'The story of Olea is woven from the hands of countless local families who have tended these hills for centuries. In 1924, a collective vision emerged to protect the purity of our harvest from the industrial wave. We believe that each olive tree is a silent guardian of our culture, bearing fruit that carries the wisdom of the wind and the strength of the Tunisian sun across generations.',
+      image_alt: 'Local farmers in the olive groves'
+    },
+    process: {
+      title: 'Millennia-Old Mastery',
+      description: 'Even today, walking through the ruins of Dougga, one can find the circular basalt millstones used by ancient artisans. We combine these ancestral techniques with modern sustainability—cold-pressing the olives within hours of harvest to preserve the polyphenols and the pure, peppery finish of the Olea harvest.',
+      image_alt: 'Traditional olive pressing'
+    },
+    terroir: {
+      title: 'The Sacred Soil',
+      description: 'The unique terroir of Dougga—limestone-rich soil and Mediterranean sun—creates a nutrient-dense oil with a profile that cannot be replicated. It is a flavor shaped by history and protected by tradition. Our groves are located just a stone\'s throw from the Capitol of Dougga, absorbing the spirit of this UNESCO World Heritage site.',
+      image_alt: 'Olive groves at sunset'
+    }
   },
   common: {
     logo_slogan: 'das gold von dougga',

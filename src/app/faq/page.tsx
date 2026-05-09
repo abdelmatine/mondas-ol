@@ -4,6 +4,7 @@ import { Plus, Minus, Search } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { cn } from '../../lib/utils';
 import { Link } from 'react-router-dom';
+import { fadeInUp, staggerContainer } from '../../lib/animations';
 
 const FAQS = [
   {

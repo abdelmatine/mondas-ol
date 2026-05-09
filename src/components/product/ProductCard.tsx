@@ -83,9 +83,9 @@ export const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
               src={product.images[currentImageIndex]}
               alt={product.name[currentLang]}
               loading="lazy"
-              className="absolute inset-0 w-full h-full object-cover"
+              className="absolute inset-0 w-full h-full object-cover transition-transform duration-700"
               initial={{ opacity: 0, scale: 1.1 }}
-              animate={{ opacity: 1, scale: 1 }}
+              animate={{ opacity: 1, scale: isHovered ? 1.1 : 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             />
