@@ -1,0 +1,143 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  /* Falling back to Google Fonts CDN since the local Next.js path won't resolve here */
+  src: url('https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyeMZhrib2Bg-4.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-primary), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-heading), "__Inter_f367f3", "Inter", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-primary: var(--brand-primary);
+  --color-primary-foreground: var(--brand-foreground);
+  
+  /* Map Tailwind colors to CSS variables */
+  --color-bg-page: var(--bg-page);
+  --color-bg-card: var(--bg-card);
+  --color-bg-nav: var(--bg-nav);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-border-subtle: var(--border-subtle);
+}
+
+:root {
+  /* Typography Tokens */
+  --font-primary: "__Inter_f367f3", "Inter";
+  --font-heading: "Outfit";
+
+  /* Light Theme Colors */
+  --brand-primary: #a09568;
+  --brand-foreground: #ffffff;
+  
+  --bg-page: #f5f2e8; /* Stronger beige/parchment shade */
+  --bg-card: #ffffff; /* Keeping cards white for crisp contrast on beige */
+  --bg-nav: #e8e1ca; 
+  
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  
+  --border-subtle: #e2e8f0;
+  
+  /* Button Tokens */
+  --btn-primary: var(--brand-primary);
+  --btn-text: var(--brand-foreground);
+}
+
+.dark {
+  /* Dark Theme Colors */
+  --brand-primary: #c5a059;
+  --brand-foreground: #000000;
+  
+  --bg-page: #181818;
+  --bg-card: #252525;
+  --bg-nav: #101010;
+  
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  
+  --border-subtle: #333333;
+
+  /* Button Tokens */
+  --btn-primary: var(--brand-primary);
+  --btn-text: var(--brand-foreground);
+}
+
+@layer base {
+  * {
+    @apply border-border-subtle;
+  }
+
+  body {
+    @apply font-sans antialiased text-text-main bg-bg-page transition-colors duration-300;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold tracking-tighter text-text-main;
+  }
+
+  p, span {
+    @apply text-text-muted;
+  }
+
+  button {
+    @apply cursor-pointer transition-all active:scale-95 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  input, textarea, select {
+    @apply bg-bg-card border border-border-subtle text-text-main px-4 py-2 outline-none focus:ring-1 focus:ring-primary transition-all;
+  }
+}
+
+/* Global Scrollbar Styling */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 12px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg-page);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-subtle);
+    border: 3px solid var(--bg-page);
+    border-radius: 20px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--brand-primary);
+  }
+
+  /* Firefox support */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-subtle) var(--bg-page);
+  }
+}
+
+/* Custom Utilities for Mondas Style */
+@layer components {
+  .btn-mondas {
+    @apply px-8 py-3 bg-[var(--btn-primary)] text-[var(--btn-text)] font-bold uppercase tracking-widest text-xs transition-all hover:brightness-110 active:scale-95 disabled:opacity-50;
+  }
+  
+  .glass {
+    @apply bg-bg-card/70 backdrop-blur-md border border-border-subtle;
+  }
+
+  .card-premium {
+    @apply bg-bg-card border border-border-subtle p-6 transition-all duration-300 hover:shadow-xl hover:border-primary/30;
+  }
+}
