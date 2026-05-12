@@ -34,18 +34,18 @@ export const Home = () => {
     <div className="overflow-x-hidden bg-bg-page text-text-main">
       {/* Hero Section */}
       <section className="relative h-[90vh] flex items-center px-6 lg:px-12 bg-bg-card overflow-hidden">
-        <div className="absolute inset-0 opacity-60 overflow-hidden">
+        <div className="absolute inset-0 opacity-80 overflow-hidden">
           <motion.img 
-            initial={{ scale: 1.2 }}
-            animate={{ 
-              scale: 1,
-              y: [0, -20, 0]
-            }}
-            transition={{ 
-              scale: { duration: 2, ease: [0.22, 1, 0.36, 1] },
-              y: { duration: 10, repeat: Infinity, ease: "linear" }
-            }}
-            src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=1920" 
+            // initial={{ scale: 1.2 }}
+            // animate={{ 
+            //   scale: 1,
+            //   y: [0, -20, 0]
+            // }}
+            // transition={{ 
+            //   scale: { duration: 2, ease: [0.22, 1, 0.36, 1] },
+            //   y: { duration: 10, repeat: Infinity, ease: "linear" }
+            // }}
+            src="/dougga/dougga5.jpg" 
             className="w-full h-full object-cover"
             alt="Olive Grove"
           />
@@ -59,9 +59,9 @@ export const Home = () => {
             <motion.span variants={fadeInUp} className="text-primary font-bold uppercase tracking-[0.4em] text-[10px] mb-4 block">{t('hero.est', 'Est. 1924')} • {t('hero.premium_quality')}</motion.span>
             <motion.h1 variants={fadeInUp} className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[0.9] mb-8">
               {currentLang === 'de' ? (
-                <>Essenz der <span className="text-primary italic font-serif font-normal">Natur</span> in jedem Tropfen</>
+                <>Essenz der <span className="text-[#c5a059] italic font-serif font-normal">Natur</span> in jedem Tropfen</>
               ) : currentLang === 'en' ? (
-                <>Essence of <span className="text-primary italic font-serif font-normal">Nature</span> in Every Drop</>
+                <>Essence of <span className="text-[#c5a059] italic font-serif font-normal">Nature</span> in Every Drop</>
               ) : (
                 t('hero.title')
               )}
@@ -102,7 +102,7 @@ export const Home = () => {
                 repeat: Infinity,
                 ease: "linear"
               }}
-              src="/harvest.jpg" 
+              src="/dougga/dougga1.jpg" 
               loading="lazy"
               className="w-full aspect-[4/5] object-cover rounded-sm grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
               alt="Harvest"

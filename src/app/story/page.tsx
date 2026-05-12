@@ -74,7 +74,7 @@ export const Story = () => {
             <div className="aspect-[4/5] overflow-hidden border border-border-subtle bg-bg-card">
               <motion.img 
                 whileHover={{ scale: 1.1 }}
-                transition={{ duration: 0.4, ease: "easeOut" }}
+                transition={{ duration: 0.1, ease: "easeOut" }}
                 src="/story/story2.jpg" 
                 alt={t('story.history.image_alt')}
                 className="w-full h-full object-cover transition-all duration-500"
@@ -96,7 +96,7 @@ export const Story = () => {
             <div className="aspect-[4/5] overflow-hidden border border-border-subtle bg-bg-card">
               <motion.img 
                 whileHover={{ scale: 1.1 }}
-                transition={{ duration: 0.4, ease: "easeOut" }}
+                transition={{ duration: 0.1, ease: "easeOut" }}
                 src="/story/story3.jpg" 
                 alt={t('story.heritage.image_alt')}
                 className="w-full h-full object-cover transition-all duration-500"
@@ -152,8 +152,8 @@ export const Story = () => {
             <div className="aspect-[4/5] overflow-hidden border border-border-subtle bg-bg-card">
               <motion.img 
                 whileHover={{ scale: 1.1 }}
-                transition={{ duration: 0.4, ease: "easeOut" }}
-                src="/story/story4.jpg" 
+                transition={{ duration: 0.1, ease: "easeOut" }}
+                src="/dougga/dougga2.jpg" 
                 alt={t('story.process.image_alt')}
                 className="w-full h-full object-cover transition-all duration-500"
               />
@@ -187,7 +187,7 @@ export const Story = () => {
           >
             <motion.img 
               whileHover={{ scale: 1.05 }}
-              transition={{ duration: 0.6, ease: "easeOut" }}
+              transition={{ duration: 0.1, ease: "easeOut" }}
               src="/story/story5.jpg" 
               className="w-full h-full object-cover transition-transform duration-1000"
               alt="Mediterranean Landscape"
